@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EyZ Dosya · Gizlilik politikası</title>
+<meta name="description" content="EyZ Dosya gizlilik politikası / privacy policy.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+<p><a href="./">← EyZ Dosya</a></p>
+<h1>Gizlilik politikası</h1>
+<p class="alt">Son güncelleme: 27 Aralık 2026 · <a href="#en">English</a></p>
+
+<h2>Özet</h2>
+<p>EyZ Dosya'nın geliştiricisinin bir sunucusu yoktur. Uygulama geliştiriciye hiçbir veri göndermez, reklam içermez. Dosyaların telefonunda ve
+senin bağladığın hesaplarda kalır; başka bir yere yalnız sen istediğinde gider.</p>
+
+<h2>Telefonda</h2>
+<ul>
+<li>Dosya erişimi izni, dosyalarını listelemek, açmak ve senin istediğin işlemleri yapmak için kullanılır.</li>
+<li>Arama dizini, etiketler, notlar ve dosya geçmişi uygulamanın kendi alanında tutulur. Resimlerdeki yazı telefonda tanınır; resim dışarı
+gönderilmez. Bu iş için kullanılan Google ML Kit kitaplığı, Google'a kendi çalışma ve kullanım ölçümlerini gönderebilir.</li>
+<li>Bağlantı parolaları ve erişim belirteçleri Android Keystore anahtarıyla şifrelenir.</li>
+<li>Konum izni isteğe bağlıdır ve yalnız eşitlemeyi seçtiğin Wi-Fi ağlarıyla sınırlamak için ağın adını okumakta kullanılır. Kamera yalnız
+karekod okutmak için kullanılır.</li>
+</ul>
+
+<h2>Google hesabı ve Google Drive</h2>
+<ul>
+<li>Drive isteğe bağlıdır; sen hesap bağlamadıkça Google hesabına erişilmez. Parolan uygulamaya verilmez.</li>
+<li><code>https://www.googleapis.com/auth/drive</code> izni istenir. Uygulama bununla Drive'ındaki dosyaları ve klasörleri listeler; senin isteğinle
+açar, indirir, yükler, taşır, yeniden adlandırır ve siler. Kurduğun eşitleme ve yedekler de seçtiğin klasörlerde kendiliğinden çalışır.</li>
+<li>Dosyalar telefon ile Google arasında doğrudan aktarılır. Açtığın dosyaların geçici kopyaları ve "Çevrimdışı tut" dediğin dosyalar
+uygulamanın kendi alanında saklanır.</li>
+<li>Google hesabından alınan veriler geliştiriciye gönderilmez, satılmaz; reklam için ya da yapay zekâ modeli eğitmek için kullanılmaz. Üçüncü bir
+tarafa yalnız sen istersen gider: dosyayı kendin paylaşman, başka bir hesaba kopyalaman ya da aşağıdaki yapay zekâ özelliğini kullanman gibi.</li>
+<li>EyZ Dosya'nın Google API'lerinden aldığı bilgileri kullanması ve aktarması,
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na,
+Sınırlı Kullanım koşulları dahil, uyar.</li>
+</ul>
+
+<h2>Yapay zekâ (isteğe bağlı)</h2>
+<ul>
+<li>Kapalı gelir; ancak kendi Claude API anahtarını girersen çalışır.</li>
+<li>Yalnız sen bir işi başlattığında ve o tür iş için onay verdiğinde istek gönderilir. Özet ve soruda belgenin yazısı ile sorun; ad önerisinde dosya
+adları ve içlerindeki yazının başı; aramada yazdığın cümle; temizlik önerisinde yalnız tür, sayı ve boyut toplamları Anthropic'e
+(api.anthropic.com) gider. Seçtiğin belge bağlı bir bulut hesabındaysa onun yazısı da buna girer.</li>
+<li>Onaylarını ayarlardan sıfırlayabilirsin.</li>
+</ul>
+
+<h2>Diğer ağ bağlantıları</h2>
+<ul>
+<li>Senin eklediğin sunuculara ve hesaplara (SMB, SFTP, FTP, WebDAV, OneDrive, Dropbox, Git) bağlanır.</li>
+<li>Açarsan yerel ağdaki cihazlarla dosya paylaşır.</li>
+<li>Yeni sürüm denetimi için GitHub'a bağlanır.</li>
+</ul>
+
+<h2>Verilerini silme ve izni geri alma</h2>
+<ul>
+<li>Uygulamada Google Drive bağlantısını sil: Google izni geri verilir, erişim bilgisi ve çevrimdışı kopyalar silinir. Drive'daki dosyalarına
+dokunulmaz.</li>
+<li>Google hesabında <a href="https://myaccount.google.com/connections">Üçüncü taraf bağlantıları</a> sayfasından erişimi kaldırabilirsin.</li>
+<li>Uygulamayı kaldırınca uygulamanın kendi alanındaki her şey silinir.</li>
+</ul>
+
+<h2>İletişim</h2>
+<p>Sorular için: <a href="https://github.com/erhanyavuz/eyz-dosya/issues">github.com/erhanyavuz/eyz-dosya/issues</a></p>
+
+<hr>
+
+<h1 id="en">Privacy policy</h1>
+<p class="alt">Last updated: 27 December 2026</p>
+
+<h2>Summary</h2>
+<p>The developer of EyZ Dosya runs no server. The app sends no data to the developer and contains no ads. Your files stay on your phone and in the
+accounts you connect; they go anywhere else only when you ask for it.</p>
+
+<h2>On the phone</h2>
+<ul>
+<li>The file access permission is used to list and open your files and to carry out the actions you request.</li>
+<li>The search index, tags, notes and file history are kept in the app's own storage. Text in images is recognised on the phone; the images are not
+sent anywhere. The Google ML Kit library used for this may send its own performance and usage metrics to Google.</li>
+<li>Connection passwords and access tokens are encrypted with an Android Keystore key.</li>
+<li>The location permission is optional and is used only to read the Wi-Fi network name, so that sync can be limited to networks you choose. The
+camera is used only to scan QR codes.</li>
+</ul>
+
+<h2>Google account and Google Drive</h2>
+<ul>
+<li>Drive is optional; the app does not access a Google account unless you connect one. Your password is never given to the app.</li>
+<li>The <code>https://www.googleapis.com/auth/drive</code> scope is requested. With it the app lists the files and folders in your Drive and, at your
+request, opens, downloads, uploads, moves, renames and deletes them. Sync and backup jobs you set up also run automatically on the folders you
+chose.</li>
+<li>Files travel directly between the phone and Google. Temporary copies of files you open, and files you mark to keep offline, are stored in the
+app's own storage.</li>
+<li>Data obtained from your Google account is not sent to the developer, is not sold, and is not used for advertising or to train AI models. It goes
+to a third party only if you ask for it, for example by sharing a file yourself, copying it to another account or using the AI feature below.</li>
+<li>EyZ Dosya's use and transfer of information received from Google APIs adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the
+Limited Use requirements.</li>
+</ul>
+
+<h2>AI (optional)</h2>
+<ul>
+<li>Off by default; it works only if you enter your own Claude API key.</li>
+<li>A request is sent only when you start a task and have approved that kind of task. For summaries and questions, the document's text and your
+question; for name suggestions, file names and the beginning of their text; for search, the sentence you typed; for cleanup suggestions, only totals
+by type, count and size are sent to Anthropic (api.anthropic.com). If the document you chose is in a connected cloud account, its text is included.</li>
+<li>You can reset your approvals in the settings.</li>
+</ul>
+
+<h2>Other network connections</h2>
+<ul>
+<li>The app connects to the servers and accounts you add (SMB, SFTP, FTP, WebDAV, OneDrive, Dropbox, Git).</li>
+<li>If you turn it on, it shares files with devices on the local network.</li>
+<li>It contacts GitHub to check for a new version.</li>
+</ul>
+
+<h2>Deleting your data and revoking access</h2>
+<ul>
+<li>Delete the Google Drive connection in the app: the Google permission is given back, and access details and offline copies are deleted. The files
+in your Drive are not touched.</li>
+<li>You can remove access on the <a href="https://myaccount.google.com/connections">Third-party connections</a> page of your Google account.</li>
+<li>Uninstalling the app deletes everything in the app's own storage.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions: <a href="https://github.com/erhanyavuz/eyz-dosya/issues">github.com/erhanyavuz/eyz-dosya/issues</a></p>
+
+<footer>
+<a href="./">EyZ Dosya</a> · <a href="kosullar.html">Kullanım koşulları · Terms of service</a>
+</footer>
+</main>
+</body>
+</html>
